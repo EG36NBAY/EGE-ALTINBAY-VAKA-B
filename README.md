@@ -1,4 +1,4 @@
-# İşKöprüsü · Vaka B
+# İşKöprüsü · Vaka B Ege Altınbay 261401601 
 
 MTH106 Dönem Projesi · **Vaka B: İşe Alımda Akıllı Ön Eleme** · Sürüm 0.8.3 · Hazırlayan: Ege Altınbay
 
